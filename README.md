@@ -24,11 +24,12 @@ then open http://localhost:8000/ in a browser (a recent Chrome, Edge or Firefox)
   `Q` / `E`; `Home` goes back to the home view; `V` changes the view mode.
 - **Hand:** press on a creature to pick it up, release to drop it.
 
-Join the entrance (west) to your HQ (east) before the countdown runs out. If the HQ's goblin shaman dies, the game is lost.
+The heroes come from the sunlit outside in the north-west corner, through the cave. Join the cave to your HQ (east) before
+the countdown runs out. If the HQ's goblin shaman dies, the game is lost.
 
 ---
 
-This repository only holds the built demo (published from a private development repository): version v1, built 2026-11-27 from commit 541f7ea.
+This repository only holds the built demo (published from a private development repository): version 2026-11-27, built 2026-11-27 from commit e28ddce.
 
 **Licence:** all rights reserved. You may play the game for your own personal, non-commercial entertainment; copying,
 redistributing, modifying, reverse engineering or reusing any part of it (code, art, models, data) is not permitted.

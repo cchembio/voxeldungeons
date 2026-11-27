@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Voxel Dungeons</title>
-<style>html,body{color:#ece4d4;background:#06070a;height:100%;margin:0;font:14px/1.4 system-ui,sans-serif;overflow:hidden}canvas{touch-action:none;width:100%;height:100%;display:block;position:fixed;inset:0}.panel{background:#0e0d10d6;border:1px solid #3a342c;border-radius:8px}.hud{gap:8px;width:210px;padding:10px 12px;display:grid;position:fixed;top:16px;right:16px}.hud h1{letter-spacing:.04em;color:#f0c98a;margin:0;font-size:15px}.hud button{font:inherit;color:#ece4d4;cursor:pointer;background:#221d18;border:1px solid #5a4b38;border-radius:6px;padding:5px 10px;font-size:13px}.hud button.on{color:#fff2d6;background:#4a3a22;border-color:#f0c98a}.hud button:disabled{opacity:.4;cursor:default}#build{padding:7px 12px;font-size:14px;font-weight:600}.tools{gap:6px;display:grid}.info{color:#a99c86;font-variant-numeric:tabular-nums;font-size:12px}.game{white-space:pre-line;color:#ece4d4}.log{white-space:pre-line;max-height:9.5em;overflow:hidden}.banner{letter-spacing:.08em;color:#ff9a6b;padding:14px 40px;font-size:40px;font-weight:700;position:fixed;top:38%;left:50%;transform:translate(-50%,-50%)}.timer{color:#f0c98a;font-variant-numeric:tabular-nums;white-space:nowrap;padding:6px 14px;font-size:16px;font-weight:600;position:fixed;top:14px;left:50%;transform:translate(-50%)}.timer.warn{color:#ff9a6b}.caption{color:#f0c98a;text-align:center;max-width:calc(100% - 32px);padding:6px 12px;font-size:13px;position:fixed;bottom:18px;left:50%;transform:translate(-50%)}@media (width<=640px){.timer{font-size:14px;top:auto;bottom:64px}.hud{width:160px}}</style>
-  <script type="module" crossorigin src="./assets/demo-Dmvyo1As.js"></script>
+<style>html,body{color:#ece4d4;background:#06070a;height:100%;margin:0;font:14px/1.4 system-ui,sans-serif;overflow:hidden}canvas{touch-action:none;width:100%;height:100%;display:block;position:fixed;inset:0}.panel{background:#0e0d10d6;border:1px solid #3a342c;border-radius:8px}.hud{gap:8px;width:210px;padding:10px 12px;display:grid;position:fixed;top:16px;right:16px}.hud h1{letter-spacing:.04em;color:#f0c98a;margin:0;font-size:15px}.hud button{font:inherit;color:#ece4d4;cursor:pointer;background:#221d18;border:1px solid #5a4b38;border-radius:6px;padding:5px 10px;font-size:13px}.hud button.on{color:#fff2d6;background:#4a3a22;border-color:#f0c98a}.hud button:disabled{opacity:.4;cursor:default}#build{padding:7px 12px;font-size:14px;font-weight:600}.tools{gap:6px;display:grid}.info{color:#a99c86;font-variant-numeric:tabular-nums;font-size:12px}.game{white-space:pre-line;color:#ece4d4}.log{white-space:pre-line;max-height:9.5em;overflow:hidden}.banner{letter-spacing:.08em;color:#ff9a6b;padding:14px 40px;font-size:40px;font-weight:700;position:fixed;top:38%;left:50%;transform:translate(-50%,-50%)}.timer{color:#f0c98a;font-variant-numeric:tabular-nums;white-space:nowrap;padding:6px 14px;font-size:16px;font-weight:600;position:fixed;top:14px;left:50%;transform:translate(-50%)}.timer.warn{color:#ff9a6b}.caption{color:#f0c98a;text-align:center;max-width:calc(100% - 32px);padding:6px 12px;font-size:13px;position:fixed;bottom:18px;left:50%;transform:translate(-50%)}.intro{color:#ece4d4;z-index:10;width:min(560px,100% - 32px);max-height:calc(100% - 32px);padding:18px 22px;font-size:14px;line-height:1.45;position:fixed;top:50%;left:50%;overflow:auto;transform:translate(-50%,-50%)}.intro h1{letter-spacing:.04em;color:#f0c98a;margin:0 0 6px;font-size:24px}.intro h2{color:#f0c98a;margin:14px 0 4px;font-size:15px}.intro ul{margin:4px 0;padding-left:20px}.intro li{margin:2px 0}.intro kbd{font:inherit;background:#221d18;border:1px solid #5a4b38;border-radius:4px;padding:0 5px;font-size:12px}.intro .go{font:inherit;color:#fff2d6;cursor:pointer;background:#4a3a22;border:1px solid #f0c98a;border-radius:6px;margin:16px auto 0;padding:8px 22px;font-size:15px;font-weight:600;display:block}@media (width<=640px){.timer{font-size:14px;top:auto;bottom:64px}.hud{width:160px}}</style>
+  <script type="module" crossorigin src="./assets/demo-CvA-8WZM.js"></script>
 </head>
 <body>
 <canvas id="view" aria-label="A dungeon dug into rock, seen from above at an angle"></canvas>
@@ -20,5 +20,30 @@
 </div>
 <div class="caption panel" id="caption">Loading…</div>
 <div class="banner panel" id="banner" hidden>Defeat</div>
+<div class="intro panel" id="intro" role="dialog" aria-labelledby="intro-title" hidden>
+  <h1 id="intro-title">Voxel Dungeons</h1>
+  <p>You are the keeper of a dungeon. Heroes will come from the sunlit outside in the north-west, through the cave, to kill
+    your HQ's goblin shaman (east). Dig the dungeon, place lairs for its creatures, and keep the shaman alive.</p>
+  <h2>First: join the cave to your HQ</h2>
+  <ul>
+    <li>You start in <b>build mode</b> with <b>Dig</b> selected: click or drag over rock to mark it (green); press a marked
+      cell to take the mark off.</li>
+    <li>Leave build mode (the <b>Build</b> button or <kbd>B</kbd>) and the marked rock is dug.</li>
+    <li>Join the cave to the HQ before the countdown at the top runs out, or the shortest way is dug for you. Once they are
+      joined the game starts, and the first heroes come one minute later; more follow every minute.</li>
+  </ul>
+  <h2>Your dungeon</h2>
+  <ul>
+    <li>In build mode, pick a structure and click to place it: a <b>Goblin Lair</b>, a <b>Spider Lair</b>, an
+      <b>Ogre Lair</b>, a <b>Cemetery</b> (fallen knights dragged there rise as skeletons). Building pauses a running game.</li>
+    <li>Press on a creature to pick it up, release to drop it.</li>
+  </ul>
+  <h2>Camera</h2>
+  <ul>
+    <li>Pan: <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>, the arrows, the screen edge or a middle drag. Zoom: the wheel.
+      Turn: a right drag or <kbd>Q</kbd> / <kbd>E</kbd>. <kbd>Home</kbd>: the home view. <kbd>V</kbd>: the view mode.</li>
+  </ul>
+  <button class="go" id="intro-go">Start digging</button>
+</div>
 </body>
 </html>
