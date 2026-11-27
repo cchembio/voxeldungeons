@@ -1,0 +1,39 @@
+Voxel Dungeons
+Copyright (c) 2026 cchembio. All rights reserved.
+
+PROPRIETARY LICENCE
+
+This repository and everything in it (the game, its program code in any form, its data, models, images, voxel art,
+characters, designs and text; together "the Software") are protected by copyright and are the property of the
+copyright holder. The Software is not open source and is not offered under any open-source or free licence.
+
+1. Permitted use. You may only run and play the Software for your own personal, non-commercial entertainment:
+   (a) in a web browser, from the copyright holder's own publication (https://cchembio.github.io/voxeldungeons/), or
+   (b) from an unmodified copy on your own device, made solely for that purpose and not shared with anyone.
+
+2. Everything else is prohibited unless the copyright holder has given you prior written permission. In particular,
+   you may not:
+   (a) copy, reproduce, mirror, host, publish, distribute, share, sell, rent, lend or sublicense the Software or any
+       part of it, in any form or medium;
+   (b) modify, adapt, translate or create derivative works of the Software or any part of it, including its art,
+       models, characters and designs;
+   (c) decompile, disassemble, de-minify or otherwise reverse engineer the Software, or extract its code, data, models
+       or art, except to the extent that applicable law expressly permits this despite this restriction;
+   (d) use the Software or any part of it in or for any other product, project, service or publication, commercial or
+       not;
+   (e) use the Software or any part of it to train, fine-tune, evaluate or otherwise develop any machine-learning or
+       artificial-intelligence system, or include it in any dataset;
+   (f) remove or alter this licence or any copyright notice.
+
+3. Forks. Where the terms of the platform hosting this repository allow you to view or fork it, that right extends
+   only to what those terms require; it grants no further rights under this licence.
+
+4. No warranty. The Software is provided "as is", without warranty of any kind, express or implied, including the
+   warranties of merchantability, fitness for a particular purpose and non-infringement. In no event shall the
+   copyright holder be liable for any claim, damages or other liability arising from or in connection with the
+   Software or its use.
+
+5. Termination. Any use outside section 1 ends your permission to use the Software at once. The copyright holder
+   reserves all rights not expressly granted here.
+
+For any permission beyond section 1, contact the copyright holder through https://github.com/cchembio.
