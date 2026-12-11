@@ -4,20 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Voxel Dungeons</title>
-<style>html,body{color:#ece4d4;background:#06070a;height:100%;margin:0;font:14px/1.4 system-ui,sans-serif;overflow:hidden}canvas{touch-action:none;width:100%;height:100%;display:block;position:fixed;inset:0}.panel{background:#0e0d10d6;border:1px solid #3a342c;border-radius:8px}.bars{pointer-events:none;gap:3px;width:132px;padding:5px 7px;font-size:10px;display:grid;position:fixed;top:0;left:0;transform:translate(-50%,-100%)}.bars .name{color:#f0c98a;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.bars .row{color:#cfc6b4;grid-template-columns:38px 1fr;align-items:center;gap:4px;display:grid}.bars .track{background:#2a2622;border-radius:3px;height:6px;overflow:hidden}.bars .fill{width:0;height:100%}.bars .doing{color:#e8dfcc;white-space:normal;font-style:italic;line-height:1.25}.bars .morale .fill{background:#d9b44a}.bars .xp .fill{background:#6aa6e8}.bars .health .fill{background:#c9473d}.hud{gap:8px;width:210px;padding:10px 12px;display:grid;position:fixed;top:16px;right:16px}.hud h1{letter-spacing:.04em;color:#f0c98a;margin:0;font-size:15px}.hud button{font:inherit;color:#ece4d4;cursor:pointer;background:#221d18;border:1px solid #5a4b38;border-radius:6px;padding:5px 10px;font-size:13px}.hud button.on{color:#fff2d6;background:#4a3a22;border-color:#f0c98a}.hud button:disabled{opacity:.4;cursor:default}#build{padding:7px 12px;font-size:14px;font-weight:600}.tools{gap:6px;display:grid}.info{color:#a99c86;font-variant-numeric:tabular-nums;font-size:12px}.game{white-space:pre-line;color:#ece4d4}.log{white-space:pre-line;max-height:9.5em;overflow:hidden}.banner{letter-spacing:.08em;color:#ff9a6b;padding:14px 40px;font-size:40px;font-weight:700;position:fixed;top:38%;left:50%;transform:translate(-50%,-50%)}.timer{color:#f0c98a;font-variant-numeric:tabular-nums;white-space:nowrap;padding:6px 14px;font-size:16px;font-weight:600;position:fixed;top:14px;left:50%;transform:translate(-50%)}.timer.warn{color:#ff9a6b}.caption{color:#f0c98a;text-align:center;max-width:calc(100% - 32px);padding:6px 12px;font-size:13px;position:fixed;bottom:18px;left:50%;transform:translate(-50%)}.intro{color:#ece4d4;z-index:10;width:min(560px,100% - 32px);max-height:calc(100% - 32px);padding:18px 22px;font-size:14px;line-height:1.45;position:fixed;top:50%;left:50%;overflow:auto;transform:translate(-50%,-50%)}.intro h1{letter-spacing:.04em;color:#f0c98a;margin:0 0 6px;font-size:24px}.intro h2{color:#f0c98a;margin:14px 0 4px;font-size:15px}.intro ul{margin:4px 0;padding-left:20px}.intro li{margin:2px 0}.intro kbd{font:inherit;background:#221d18;border:1px solid #5a4b38;border-radius:4px;padding:0 5px;font-size:12px}.intro .go{font:inherit;color:#fff2d6;cursor:pointer;background:#4a3a22;border:1px solid #f0c98a;border-radius:6px;margin:16px auto 0;padding:8px 22px;font-size:15px;font-weight:600;display:block}@media (width<=640px){.timer{font-size:14px;top:auto;bottom:64px}.hud{width:160px}}</style>
-  <script type="module" crossorigin src="./assets/demo-BZ-C20qj.js"></script>
+<style>html,body{color:#ece4d4;background:#06070a;height:100%;margin:0;font:14px/1.4 system-ui,sans-serif;overflow:hidden}canvas{touch-action:none;width:100%;height:100%;display:block;position:fixed;inset:0}.panel{background:#0e0d10d6;border:1px solid #3a342c;border-radius:8px}[hidden]{display:none!important}.bars{pointer-events:none;gap:3px;width:132px;padding:5px 7px;font-size:10px;display:grid;position:fixed;top:0;left:0;transform:translate(-50%,-100%)}.bars .name{color:#f0c98a;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.bars .row{color:#cfc6b4;grid-template-columns:38px 1fr;align-items:center;gap:4px;display:grid}.bars .track{background:#2a2622;border-radius:3px;height:6px;overflow:hidden}.bars .fill{width:0;height:100%}.bars .doing{color:#e8dfcc;white-space:normal;font-style:italic;line-height:1.25}.bars .morale .fill{background:#d9b44a}.bars .xp .fill{background:#6aa6e8}.bars .health .fill{background:#c9473d}.hud{gap:8px;width:210px;padding:10px 12px;display:grid;position:fixed;top:16px;right:16px}.hud h1{letter-spacing:.04em;color:#f0c98a;margin:0;font-size:15px}.hud button{font:inherit;color:#ece4d4;cursor:pointer;background:#221d18;border:1px solid #5a4b38;border-radius:6px;padding:5px 10px;font-size:13px}.hud button.on{color:#fff2d6;background:#4a3a22;border-color:#f0c98a}.hud button:disabled{opacity:.4;cursor:default}.hud .heroes{flex-wrap:wrap;align-items:center;gap:6px;margin-top:6px;display:flex}.hud .heroes:before{content:"Send:";opacity:.8;font-size:12px}.fps{white-space:nowrap;text-overflow:ellipsis;color:#f0c98a;font-variant-numeric:tabular-nums;pointer-events:none;max-width:calc(100vw - 32px);padding:4px 9px;font-size:13px;font-weight:600;position:fixed;top:16px;left:16px;overflow:hidden}.tools{gap:6px;display:grid}.info{color:#a99c86;font-variant-numeric:tabular-nums;font-size:12px}.game{white-space:pre-line;color:#ece4d4}.log{white-space:pre-line;max-height:9.5em;overflow:hidden}.banner{letter-spacing:.08em;color:#ff9a6b;padding:14px 40px;font-size:40px;font-weight:700;position:fixed;top:38%;left:50%;transform:translate(-50%,-50%)}.timer{color:#f0c98a;font-variant-numeric:tabular-nums;white-space:nowrap;padding:6px 14px;font-size:16px;font-weight:600;position:fixed;top:14px;left:50%;transform:translate(-50%)}.timer.warn{color:#ff9a6b}.caption{color:#f0c98a;text-align:center;max-width:calc(100% - 32px);padding:6px 12px;font-size:13px;position:fixed;bottom:18px;left:50%;transform:translate(-50%)}.intro{color:#ece4d4;z-index:10;width:min(560px,100% - 32px);max-height:calc(100% - 32px);padding:18px 22px;font-size:14px;line-height:1.45;position:fixed;top:50%;left:50%;overflow:auto;transform:translate(-50%,-50%)}.intro h1{letter-spacing:.04em;color:#f0c98a;margin:0 0 6px;font-size:24px}.intro h2{color:#f0c98a;margin:14px 0 4px;font-size:15px}.intro ul{margin:4px 0;padding-left:20px}.intro li{margin:2px 0}.intro kbd{font:inherit;background:#221d18;border:1px solid #5a4b38;border-radius:4px;padding:0 5px;font-size:12px}.intro .go{font:inherit;color:#fff2d6;cursor:pointer;background:#4a3a22;border:1px solid #f0c98a;border-radius:6px;margin:16px auto 0;padding:8px 22px;font-size:15px;font-weight:600;display:block}.menu{z-index:9;gap:8px;width:min(440px,100% - 32px);max-height:calc(100% - 32px);padding:16px 20px;display:grid;position:fixed;top:50%;left:50%;overflow:auto;transform:translate(-50%,-50%)}.menu h2{letter-spacing:.04em;color:#f0c98a;margin:0 0 4px;font-size:20px}.menu button{font:inherit;color:#ece4d4;cursor:pointer;background:#221d18;border:1px solid #5a4b38;border-radius:6px;padding:7px 12px;font-size:14px}.menu button.primary{color:#fff2d6;background:#4a3a22;border-color:#f0c98a}.menu button:disabled{opacity:.4;cursor:default}.menu .rows{gap:2px;display:grid}.menu .row{grid-template-columns:1fr 150px;align-items:center;gap:10px;margin-top:6px;display:grid}.menu select{font:inherit;color:#ece4d4;background:#221d18;border:1px solid #5a4b38;border-radius:5px;padding:4px 6px;font-size:13px}.menu .hint{color:#a99c86;font-size:11px}.menu .note{color:#a99c86;margin:6px 0 0;font-size:12px}@media (width<=640px){.timer{font-size:14px;top:auto;bottom:64px}.hud{width:160px}}</style>
+  <script type="module" crossorigin src="./assets/demo-CXUx7YkT.js"></script>
 </head>
 <body>
 <canvas id="view" aria-label="A dungeon dug into rock, seen from above at an angle"></canvas>
+<div class="fps panel" id="fps" aria-label="Frames per second">– fps</div>
 <div class="timer panel" id="timer">Loading…</div>
 <div class="hud panel">
   <h1>Dungeon · demo</h1>
-  <button id="build" title="Build mode (B): dig and paint rooms; pauses a running game">Build</button>
-  <div class="tools" id="tools" hidden></div>
+  <button id="menu-open" title="Menu (Esc): pause, video settings">Menu</button>
+  <button id="pause" title="Pause (Esc): the game stands still; rooms and traps are shown; the tools still work">Pause</button>
+  <div class="heroes"><button id="send-knight" title="Send a level 1 knight in over the trail">Knight</button><button id="send-mage" title="Send a level 1 mage in over the trail">Mage</button><button id="send-ranger" title="Send a level 1 ranger in over the trail">Ranger</button><button id="send-paladin" title="Send a level 1 paladin in over the trail">Paladin</button><button id="send-rogue" title="Send a level 1 rogue in over the trail">Rogue</button><button id="send-thief" title="Send a level 1 thief in over the trail">Thief</button><button id="send-villager" title="Send a level 1 villager in over the trail">Villager</button></div>
+  <div class="tools" id="tools"></div>
   <div class="info" id="info"></div>
   <div class="info game" id="game"></div>
   <div class="info log" id="log"></div>
 </div>
+<div class="menu panel" id="menu" role="dialog" aria-labelledby="menu-title" hidden></div>
 <div class="caption panel" id="caption">Loading…</div>
 <div class="banner panel" id="banner" hidden>Defeat</div>
 <div class="bars panel" id="bars" hidden aria-live="polite">
@@ -31,36 +35,38 @@
   <h1 id="intro-title">Voxel Dungeons</h1>
   <p>You are the keeper of a dungeon. Heroes come from the sunlit outside in the north-west, through the cave. Your
     <b>goblin shaman</b> waits in its <b>Goblin Lair</b> in the east. <b>If no goblin shaman is left alive, you lose.</b></p>
-  <h2>First: join the cave to your lair</h2>
+  <h2>Building and heroes</h2>
   <ul>
-    <li>You start in <b>build mode</b> with <b>Dig</b> selected: click or drag over rock to mark it (green); press a marked
-      cell to take the mark off. Leave build mode (<b>Build</b> or <kbd>B</kbd>) and the marked rock is dug.</li>
-    <li>Join the cave to your lair before the countdown at the top runs out, or you lose. Once joined, the game starts;
-      heroes come every 2 minutes, from the third wave a knight and a mage together.</li>
+    <li>You start with <b>Dig</b> selected: drag a rectangle over rock (a click is one cell) and it is dug when you let go.
+      Rooms are dragged out the same way. Green shows where a stroke applies, red where it does not.
+      <kbd>Esc</kbd> drops the tool, pauses the game and opens the menu (Resume, Video settings; again: back, then resume); pick a tool again from its button.</li>
+    <li>Heroes come only when you call them: <b>Send: Knight</b>, <b>Mage</b>, <b>Ranger</b>, <b>Paladin</b>, <b>Rogue</b>, <b>Thief</b> and <b>Villager</b> each send one level 1 hero in
+      through the cave. Dig a way from the cave to your lair for them to reach you.</li>
   </ul>
   <h2>Rooms</h2>
   <ul>
-    <li>In build mode, pick a room and drag a <b>rectangle</b> over dug floor (several rectangles make L shapes and larger rooms). Rooms can be any size and shape, but
+    <li>Pick a room and drag a <b>rectangle</b> over dug floor (several rectangles make L shapes and larger rooms). Rooms can be any size and shape, but
       never narrower than their minimum: <b>Goblin Lair</b> and <b>Spider Lair</b> 2 x 2, <b>Training Room</b> 2 x 3,
-      <b>Cemetery</b> 3 x 3. Cells that do not fit turn grey and are left out. <b>Erase</b> takes a rectangle of painted cells off again. Rooms are tinted and named only while building.</li>
+      <b>Cemetery</b> 3 x 3. Cells that do not fit turn red and are left out. <b>Erase</b> takes a rectangle of painted cells off again. Rooms are tinted and named (and your traps outlined) while the game is paused.</li>
     <li>Rooms of different kinds may not touch. Two lairs of the same kind that touch become one, and their bosses fight to
       the death.</li>
     <li>Each <b>Goblin Lair</b> gets a goblin shaman, each <b>Spider Lair</b> a giant spider. Goblins are born only while
       their shaman lives, spiders only while their giant spider lives; bigger lairs hold more. Lairs of the same kind are
       rivals.</li>
     <li>An <b>Ogre Lair</b> lies hidden somewhere in the rock: dig to it and its ogre joins you.</li>
+    <li>Caves of <b>lava</b> and underground <b>lakes</b> lie hidden in the rock: a dig that touches one opens the whole cave. Lava burns and blocks the way; creatures wade through water, slower.</li>
     <li>Goblins drag fallen heroes to the <b>Cemetery</b>, where they are buried and rise as skeletons two minutes later.</li>
     <li>Goblins and skeletons with nothing to do train at the dummies of a <b>Training Room</b> and gain experience; goblins
       lose heart doing it. Downhearted goblins go home to rest at the campfire or in a bed.</li>
     <li>A lair that lost its boss may get a new one: now and then one comes in from the outside.</li>
-    <li>Building pauses a running game. Press on a creature to pick it up, release to drop it; click one to see its bars and what it is doing (<kbd>Esc</kbd> closes them).</li>
+    <li>Press on a creature to pick it up, release to drop it; click one to see its bars and what it is doing (<kbd>Esc</kbd> closes them).</li>
   </ul>
   <h2>Camera</h2>
   <ul>
     <li>Pan: <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>, the arrows, the screen edge or a middle drag. Zoom: the wheel.
       Turn: a right drag or <kbd>Q</kbd> / <kbd>E</kbd>. <kbd>Home</kbd>: the home view. <kbd>V</kbd>: the view mode.</li>
   </ul>
-  <button class="go" id="intro-go">Start digging</button>
+  <button class="go" id="intro-go">Start</button>
 </div>
 </body>
 </html>

@@ -8,5 +8,10 @@
  "ogre": [],
  "skeleton_archer": [],
  "skeleton_shaman": [],
- "mage": []
+ "mage": [],
+ "ranger": [],
+ "paladin": [],
+ "rogue": [],
+ "thief": [],
+ "villager": []
 }
