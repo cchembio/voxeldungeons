@@ -1,0 +1,276 @@
+{
+  "raid": {
+    "[clears throat] Visitors. [creepy laugh] How very... punctual. Do make them feel welcome, won't you? Briefly.": "raid_5226ec1f84.mp3",
+    "[inhales deeply] Ahh. Can you smell it? Polished steel, fresh courage... and, very soon, regret.": "raid_bb5c5bed3a.mp3",
+    "[creepy whispering] They're coming in. [normal] Heroes, they call themselves. [chuckles darkly] I prefer to call them... supplies.": "raid_940b20ec47.mp3",
+    "Another little band of the righteous, marching into my halls as if they owned them. [sighs] They never learn. [creepy laugh] Thank goodness.": "raid_d3909c84a1.mp3",
+    "[delighted] Oh, splendid. Fresh faces. [pause] Let us see how long they keep them.": "raid_957a79a790.mp3",
+    "Do you hear that? [pause] Boots on stone. [creepy whispering] Hope, echoing down a corridor. [creepy laugh] It doesn't echo for long.": "raid_17c5d39511.mp3",
+    "[clears throat] Intruders, my dear keeper. Unannounced, unwashed and, I suspect, unprepared. [chuckles darkly] Shall we?": "raid_248a92dbd1.mp3",
+    "They have come for my gold. [pause] How touching. [creepy laugh] They shall leave with considerably less than they brought. Starting with their pulse.": "raid_f25936c791.mp3",
+    "[sighs theatrically] Heroes again. Like moths to a candle... if the candle had teeth. [creepy laugh]": "raid_962ede39d9.mp3",
+    "[creepy whispering] Listen to them... so brave at the entrance. [normal] Bravery is a wonderful thing. It goes so well with screaming.": "raid_ec0165a0d5.mp3",
+    "Ah, adventurers. [pause] Each one somebody's darling. [chuckles darkly] Each one, shortly, nobody's problem.": "raid_b930fa3932.mp3",
+    "[clears throat] Places, everyone. Places. [creepy laugh] The audience has arrived, and tonight's performance is a tragedy.": "raid_850282ac99.mp3"
+  },
+  "boss_raid": {
+    "[low, savouring] Now this... this is a different sort of guest. [pause] Someone important has come to die in my dungeon. [creepy laugh] I'm flattered.": "boss_raid_67c44d0e35.mp3",
+    "[clears throat] A champion. [sighs] They always send a champion when the little ones stop coming home. [creepy whispering] Let's send this one home in pieces.": "boss_raid_234fcc8f31.mp3",
+    "[inhales deeply] The ground trembles, the torches flicker... [creepy laugh] how wonderfully dramatic. I do adore a grand entrance. Almost as much as a grand exit.": "boss_raid_e10670b890.mp3",
+    "Behold, a hero of renown. [pause] Songs have been written about this one. [chuckles darkly] Tonight, we write the final verse.": "boss_raid_5d813034e5.mp3",
+    "[creepy whispering] Something big is coming down the trail, keeper. [normal] Bigger sword, bigger ego... [creepy laugh] bigger grave.": "boss_raid_c494fbd7e0.mp3",
+    "[delighted] Oh, they've brought their best. [pause] How generous. I shall have it mounted on the wall.": "boss_raid_63edc6e5fe.mp3",
+    "[clears throat] Attention, wretches of the deep. A great hero approaches. [pause] Do try not to embarrass me. [creepy laugh] Die slowly, if you must die at all.": "boss_raid_3b648ad693.mp3",
+    "A boss raid. [sighs contentedly] At last, someone worth the effort. [creepy whispering] Make it last, keeper. Make it... last.": "boss_raid_b62fca75f3.mp3"
+  },
+  "raid_heroes.knight": {
+    "[clears throat] A knight. All that armour, clanking down my corridors like a dropped cutlery drawer. [creepy laugh]": "raid_heroes_knight_a7c50896da.mp3",
+    "Plate mail, a sword and a sense of honour. [pause] Two of those will be useful to us afterwards.": "raid_heroes_knight_380a793418.mp3",
+    "[creepy whispering] A knight... [normal] They do so love to stand their ground. [chuckles darkly] Let's give them some ground to stand under.": "raid_heroes_knight_d45d734443.mp3",
+    "Ah, a knight. Sworn to protect the weak. [pause] [creepy laugh] Splendid. There's nobody weaker than a knight who's lost his footing.": "raid_heroes_knight_336241d1e8.mp3",
+    "[sighs] Knights. Heavy, slow and terribly sincere. [pause] Like a tombstone that hasn't found its grave yet.": "raid_heroes_knight_9c2377be84.mp3",
+    "A knight comes, shield first, as if a sheet of metal could keep out the dark. [creepy laugh] Adorable.": "raid_heroes_knight_60d36f74b9.mp3",
+    "[inhales deeply] Smell that? Polish and principles. [creepy whispering] Both rust down here.": "raid_heroes_knight_13858324c0.mp3",
+    "[clears throat] Do mind the knight, my pets. Hit him where the armour isn't. [chuckles darkly] There's always somewhere the armour isn't.": "raid_heroes_knight_eb5f6d682a.mp3"
+  },
+  "raid_heroes.ranger": {
+    "[clears throat] A ranger. Keen eyes, light step and a bow. [pause] He'll see every trap. [creepy laugh] He won't see everything else.": "raid_heroes_ranger_df3f52e11d.mp3",
+    "Ah, a woodsman, far from his woods. [creepy whispering] There are no trees down here, little ranger. Only roots... and what they feed on.": "raid_heroes_ranger_f63ce8be94.mp3",
+    "A ranger. They like to keep their distance. [chuckles darkly] Do let's close it for them.": "raid_heroes_ranger_62da8b83f3.mp3",
+    "[sighs] An archer. Plinking away from the back, as if the dark had a front and a back. [creepy laugh]": "raid_heroes_ranger_642db3a293.mp3",
+    "[creepy whispering] He's sniffing out the traps... [normal] clever boy. Let him find them all. Then let the goblins find him.": "raid_heroes_ranger_a21e282423.mp3",
+    "A ranger comes, arrow nocked, heart pounding. [pause] [chuckles darkly] I can hear it from here. Can you?": "raid_heroes_ranger_6fcbd4fcc1.mp3",
+    "[clears throat] Rangers track beasts for a living. [pause] How poetic that the beasts should track him back.": "raid_heroes_ranger_4e835d04c4.mp3",
+    "[delighted] Oh, a hunter. [creepy laugh] I do so enjoy watching a hunter learn the other half of the job.": "raid_heroes_ranger_655832f212.mp3"
+  },
+  "raid_heroes.paladin": {
+    "[clears throat] A paladin. [sighs deeply] The light of the heavens, shining into my nice, dark dungeon. How rude.": "raid_heroes_paladin_d2c26f9b92.mp3",
+    "Ah, a holy warrior. [creepy whispering] Let us see if his god takes calls this far underground.": "raid_heroes_paladin_24da80a204.mp3",
+    "A paladin. Righteous, radiant and so very sure of himself. [creepy laugh] Certainty is such a fragile thing.": "raid_heroes_paladin_cee20a32bc.mp3",
+    "[chuckles darkly] They always pray before they come in. [pause] I find it helps if they pray on the way out, too. Briefly.": "raid_heroes_paladin_af9e0107fa.mp3",
+    "A paladin approaches, glowing faintly. [pause] Like a lantern. [creepy laugh] And we all know what happens to lanterns down here.": "raid_heroes_paladin_2238521c90.mp3",
+    "[clears throat] Faith, steel and a smug little smile. [creepy whispering] Knock the smile off first. The rest follows.": "raid_heroes_paladin_fe620288cd.mp3",
+    "A champion of the light. [pause] How kind of him to bring it. [chuckles darkly] We'll put it out for him.": "raid_heroes_paladin_a6623be70a.mp3",
+    "[delighted] A paladin! Oh, the skeletons will be thrilled. [creepy laugh] Nothing cheers the dead like a little holy outrage.": "raid_heroes_paladin_9bd8f97542.mp3"
+  },
+  "raid_heroes.rogue": {
+    "[creepy whispering] A rogue... [normal] creeping about in the shadows. [pause] My shadows. [chuckles darkly] I'd have charged rent.": "raid_heroes_rogue_defc5015bb.mp3",
+    "Ah, a rogue. Daggers, leather and a deep suspicion of doors. [creepy laugh] Very wise. The doors here are the least of it.": "raid_heroes_rogue_e1222cd3e8.mp3",
+    "[clears throat] A rogue. They stab you in the back, you know. [pause] Do turn around, my pets. Show him your fronts. And your teeth.": "raid_heroes_rogue_435b98ad88.mp3",
+    "A sneak, a cutthroat, a creature of the dark. [sighs] An amateur, in other words.": "raid_heroes_rogue_8f7e806191.mp3",
+    "[creepy whispering] Hush... the rogue is trying very hard to be quiet. [creepy laugh] Let us be quieter.": "raid_heroes_rogue_5fe9ae9a20.mp3",
+    "A rogue comes, light on his feet. [pause] He'll be lighter still once the spiders are done with him.": "raid_heroes_rogue_7294445a7a.mp3",
+    "[chuckles darkly] Rogues believe that nothing is ever truly locked. [pause] They're wrong. Coffins are.": "raid_heroes_rogue_f4fb6a1165.mp3",
+    "[clears throat] Ah, a professional. [creepy laugh] It's so nice to see someone take their own death seriously.": "raid_heroes_rogue_ec28a1685e.mp3"
+  },
+  "raid_heroes.thief": {
+    "[clears throat] A thief. Of course. [sighs] Someone always comes for the silverware.": "raid_heroes_thief_6fb99a0dea.mp3",
+    "[creepy whispering] A thief... [normal] fingers twitching for my gold. [creepy laugh] Let's see how he does without the fingers.": "raid_heroes_thief_92ef2cef0f.mp3",
+    "Ah, a thief, here to disarm my traps. [pause] How thoughtful. We'll disarm him in return.": "raid_heroes_thief_078cacf22e.mp3",
+    "A thief. [chuckles darkly] He'll shout stop at the first trap he sees. [pause] He'll shout a great deal more after that.": "raid_heroes_thief_c4ca620986.mp3",
+    "[clears throat] Every coin in this dungeon has my name on it. [pause] The thief will have to settle for a headstone with his.": "raid_heroes_thief_44e403f254.mp3",
+    "[delighted] A burglar! How quaint. [creepy laugh] He's broken into the one place nobody breaks out of.": "raid_heroes_thief_dfc43c77a9.mp3",
+    "[creepy whispering] Mind your pockets, little goblins. [normal] Actually, no. Let him reach in. Something in there bites.": "raid_heroes_thief_73f48b5baf.mp3",
+    "A thief comes for the treasure. [pause] They always do. [creepy laugh] The treasure, as it happens, came for them first.": "raid_heroes_thief_0e9b3064b7.mp3"
+  },
+  "raid_heroes.villager": {
+    "[clears throat] A villager. [pause] With a pitchfork. [creepy laugh] Oh, I do love it when the peasants get ideas.": "raid_heroes_villager_c521fc3d1b.mp3",
+    "[sighs] A farmer. Lost his cow, I expect, and thought he'd look for it down here. [chuckles darkly] Close.": "raid_heroes_villager_ff37a36a0d.mp3",
+    "Ah, the common folk, armed with garden tools and indignation. [creepy whispering] Neither is much use in the dark.": "raid_heroes_villager_2a69676232.mp3",
+    "[delighted] A villager! Bless him. [creepy laugh] He'll make an excellent skeleton. They're always so used to hard work.": "raid_heroes_villager_faedf75d52.mp3",
+    "A peasant with a pickaxe, digging his way in. [pause] How industrious. [creepy laugh] He's saved us the trouble of digging his grave.": "raid_heroes_villager_279ef32786.mp3",
+    "[clears throat] Somebody's uncle has come to be a hero. [pause] He'll be somebody's late uncle by supper.": "raid_heroes_villager_0bde5f0988.mp3",
+    "[creepy whispering] Smell that? Hay, mud and courage. [normal] Mostly hay.": "raid_heroes_villager_6a4fc59cfa.mp3",
+    "A villager approaches, pitchfork high. [pause] [chuckles darkly] How rustic. How brave. How brief.": "raid_heroes_villager_03fe118cb7.mp3"
+  },
+  "raid_heroes.sorcerer": {
+    "[clears throat] A sorcerer. [pause] Someone who reads the dark arts for pleasure. [creepy laugh] So do I. We'll compare notes. Over his remains.": "raid_heroes_sorcerer_707170accd.mp3",
+    "Ah, a sorcerer with a sceptre. [sighs] Compensating, I expect.": "raid_heroes_sorcerer_08e94ae6b7.mp3",
+    "[creepy whispering] Feel that crackle in the air? [normal] Sorcery. Cheap, borrowed and about to run out.": "raid_heroes_sorcerer_ea80ae73f8.mp3",
+    "A sorcerer. They bend the elements to their will. [chuckles darkly] Let's see how they bend under a goblin.": "raid_heroes_sorcerer_0bd02b2458.mp3",
+    "[delighted] A sorcerer! Oh, how the bolts will fly... [creepy laugh] and how wonderfully they'll miss.": "raid_heroes_sorcerer_503117cb90.mp3",
+    "[clears throat] Lightning, fire, a great deal of shouting. [pause] Sorcerers do make such a scene of dying.": "raid_heroes_sorcerer_cec2571d0f.mp3",
+    "A dabbler in forces he cannot comprehend. [creepy whispering] Welcome, sorcerer. You'll fit right in. Underneath.": "raid_heroes_sorcerer_c9b232d06f.mp3",
+    "[clears throat] Arcane power, in a dungeon. [creepy laugh] Like a candle in a crypt. Lovely, and very temporary.": "raid_heroes_sorcerer_0a679a3773.mp3"
+  },
+  "lake": {
+    "[inhales deeply] Water. A black lake, deep beneath the stone. [creepy whispering] What a perfect place to lose things. Or people.": "lake_0edc7a3286.mp3",
+    "[delighted] An underground lake! [pause] Cold, still, bottomless. [creepy laugh] Just like my heart.": "lake_69057a3e10.mp3",
+    "Ah, a lake in the dark. [pause] The bodies will float, you know. [chuckles darkly] It's rather like a garden party.": "lake_2d378ac441.mp3",
+    "[creepy whispering] Listen... water lapping in the dark. [normal] Ancient water. It has drowned better men than these.": "lake_2cc1062755.mp3",
+    "[clears throat] A subterranean lake. Do mind your step, heroes. [pause] Wading is slow. [creepy laugh] Dying is not.": "lake_36884903c1.mp3",
+    "Water, keeper. [pause] Nothing makes a corpse look more peaceful than a little gentle floating. [sighs contentedly]": "lake_1382ba7ce8.mp3",
+    "[delighted] A lake! How picturesque. [creepy whispering] I can see it reddening already.": "lake_ef8ada5c08.mp3",
+    "[clears throat] An underground lake. [pause] I shall call it... the Mirror of Regret. [creepy laugh] Every hero gets one last look at himself.": "lake_2c82c4439d.mp3"
+  },
+  "lava": {
+    "[inhales deeply] Ahh, lava. The earth's own blood, glowing and furious. [creepy laugh] I feel at home already.": "lava_e696f268a4.mp3",
+    "[delighted] Molten rock! [pause] Warm, bright and absolutely merciless. My favourite kind of company.": "lava_435e6c2f28.mp3",
+    "Lava, keeper. [creepy whispering] Anything that falls in comes out as a rumour.": "lava_b4dd3e79da.mp3",
+    "[clears throat] Do take care near the lava, my pets. [pause] Not for your sake. For the paperwork.": "lava_a13dd83f39.mp3",
+    "[sighs contentedly] There's nothing quite like the glow of lava on a hero's face. [pause] Just before the hero's face goes.": "lava_22e94cc8a3.mp3",
+    "A river of fire beneath the stone. [chuckles darkly] I've always said this dungeon needed a little warmth.": "lava_c6cdde9ff6.mp3",
+    "[creepy whispering] Can you hear it bubbling? [normal] It's hungry. [creepy laugh] So are we.": "lava_62f56353b9.mp3",
+    "[clears throat] Lava. Nature's way of saying: no refunds.": "lava_a0658d38e1.mp3"
+  },
+  "pick": {
+    "[clears throat] Choose, keeper. Choose wisely. [creepy laugh] Or choose foolishly. Either way, someone dies.": "pick_afa4273bd1.mp3",
+    "New toys for the dungeon. [pause] [delighted] I do love a little shopping list of suffering.": "pick_4a873cf9bb.mp3",
+    "[creepy whispering] Three gifts from the dark... [normal] and only one for you. Which shall it be?": "pick_f934a4f5bf.mp3",
+    "[clears throat] Decisions, decisions. [pause] Somewhere, a hero is about to be very unlucky because of this.": "pick_d17bb68fd6.mp3",
+    "Take your pick, keeper. [chuckles darkly] Every card here is somebody's last day.": "pick_e4e0cd90c1.mp3",
+    "[sighs] Ah, the agony of choice. [pause] Nothing like the agony of what comes after it, mind you. [creepy laugh]": "pick_bb6f57843a.mp3",
+    "[creepy whispering] Pick one... [normal] the others will sulk. Let them.": "pick_b3cd4d44e1.mp3",
+    "[clears throat] A fresh hand. [pause] Play it cruelly.": "pick_3b052206d7.mp3"
+  },
+  "raid_wiped": {
+    "[creepy laugh] And that... is that. Every last one of them. [sighs contentedly] Wasn't that lovely?": "raid_wiped_6fe7716f50.mp3",
+    "[clears throat] The raid is over. [pause] Survivors: none. [creepy whispering] My favourite number.": "raid_wiped_8f6b4028de.mp3",
+    "[delighted] All dead! [pause] Not one escaped to tell the tale. [chuckles darkly] Which means the next lot will walk in just as cheerfully.": "raid_wiped_5ab2f78c07.mp3",
+    "Silence again. [inhales deeply] Ahh. The sweet hush of a dungeon that has eaten well.": "raid_wiped_dd7f0f6b5f.mp3",
+    "[creepy laugh] Gone. All of them. [pause] Somewhere, a village is setting an empty table.": "raid_wiped_a31ac8d23b.mp3",
+    "[clears throat] Well. That went exactly as I said it would. [pause] It always does.": "raid_wiped_91cfad29de.mp3",
+    "[sighs contentedly] Fresh corpses, freshly fallen. [creepy whispering] Somebody fetch the shovels. And the fire.": "raid_wiped_9d4141cb1c.mp3",
+    "Their quest has ended. [pause] Not with glory. Not with gold. [creepy laugh] With us.": "raid_wiped_09be5801e2.mp3"
+  },
+  "quiet": {
+    "[sighs] Quiet. [pause] Too quiet. [creepy whispering] I do so miss the screaming.": "quiet_90dcdc568c.mp3",
+    "[clears throat] Nothing moves but the goblins. [pause] And frankly, I'd rather they didn't.": "quiet_5222a5f036.mp3",
+    "[creepy whispering] Listen... [pause] nothing. [normal] The heroes are taking their time. Let them. The dungeon is patient.": "quiet_4b2ee25f89.mp3",
+    "A peaceful dungeon. [chuckles darkly] How dreadfully dull. Dig something. Build something. Kill something.": "quiet_7cf0892d87.mp3",
+    "[sighs] The goblins are scratching themselves again. [pause] Revolting little things. [creepy laugh] Still, they do clean up a corpse.": "quiet_2b3aba42ce.mp3",
+    "[clears throat] An intermission, keeper. [pause] Use it wisely. The second act is always bloodier.": "quiet_9c6bed3018.mp3",
+    "[inhales deeply] The calm before the slaughter. [creepy laugh] I do love the anticipation.": "quiet_63218e3346.mp3",
+    "[creepy whispering] They'll be back... [normal] They always come back. Fools are the one crop that never fails.": "quiet_b1e15844b6.mp3"
+  },
+  "shop": {
+    "[clears throat] Ah, the merchant. [sighs] Never trust a man who sells to the dark. [pause] Unless he's cheap.": "shop_bd8962fbd0.mp3",
+    "[creepy whispering] Mind the merchant, keeper. [normal] He smiles too much. I've had men killed for less.": "shop_2594cd9757.mp3",
+    "Wares for the wicked. [chuckles darkly] Do spend generously. Gold is no use to the dead. [pause] Theirs, I mean.": "shop_b65eebc2d1.mp3",
+    "[delighted] Shopping! [pause] Nothing lifts the spirits like a well-priced instrument of torment.": "shop_a867cc1638.mp3",
+    "[clears throat] The merchant has come. [pause] Buy something sharp. Or heavy. Ideally both.": "shop_066da79461.mp3",
+    "[creepy laugh] Every coin you spend here comes back, you know. [pause] Out of the pockets of the dead.": "shop_7c55d04f7b.mp3",
+    "[sighs] Haggling. How undignified. [creepy whispering] Just pay the man. We can always have him robbed later.": "shop_8bcd3011af.mp3",
+    "[clears throat] Browse, keeper. Take your time. [pause] The heroes certainly aren't.": "shop_ac0f8f3093.mp3"
+  },
+  "room.goblin_lair": {
+    "[sighs] A goblin lair. [pause] Straw, filth and fleas. [creepy laugh] Well, someone has to die first.": "room_goblin_lair_b9eb5095de.mp3",
+    "[clears throat] More goblins. Wretched, sniggering little things. [pause] Still, they do bleed in useful places.": "room_goblin_lair_156500a84f.mp3",
+    "A lair for the goblins. [creepy whispering] Breed, my little vermin. Breed and charge.": "room_goblin_lair_a6de64b3ed.mp3",
+    "[disgusted] Goblins. Ugh. [pause] They smell like wet regret. [chuckles darkly] Heroes hate them. That's enough for me.": "room_goblin_lair_e61152c3ca.mp3",
+    "[clears throat] Goblins: cheap, plentiful and endlessly disappointing. [pause] Perfect fodder.": "room_goblin_lair_3e0ea4d810.mp3",
+    "A goblin lair. [sighs] I'd say they'll make the place homely. [creepy laugh] They won't. They'll make it sticky.": "room_goblin_lair_6d02f70362.mp3",
+    "[creepy whispering] Hear them giggling in the straw? [normal] Repulsive. [pause] Delightful, when they're giggling over a corpse.": "room_goblin_lair_8d9b093313.mp3",
+    "[clears throat] More goblins, keeper? [pause] Very well. Somebody has to hold the heroes up while the real monsters arrive.": "room_goblin_lair_15a80adda0.mp3"
+  },
+  "room.spider_lair": {
+    "[creepy whispering] A spider lair... [normal] Webs in every corner, legs in every shadow. [creepy laugh] Charming.": "room_spider_lair_7d5d50ad88.mp3",
+    "[delighted] Spiders! Patient, silent and always hungry. [pause] My kind of tenants.": "room_spider_lair_115a86b14e.mp3",
+    "[clears throat] Spin, my darlings. [pause] Wrap them tightly. Heroes keep so much better in silk.": "room_spider_lair_8ae14c3b3e.mp3",
+    "A nest of spiders. [chuckles darkly] The heroes walk in brave. They come out... [pause] well. They don't.": "room_spider_lair_615444efc3.mp3",
+    "[creepy whispering] Eight legs, eight eyes... [normal] and not one ounce of mercy. Lovely.": "room_spider_lair_bc1339e1d3.mp3",
+    "[sighs contentedly] Webs. The finest lace this dungeon has to offer. [creepy laugh] Every thread a little trap.": "room_spider_lair_1791b52732.mp3",
+    "[clears throat] The spiders eat what they catch, you know. [pause] Slowly. [creepy whispering] From the inside.": "room_spider_lair_a88e0c8b98.mp3",
+    "A spider lair. [pause] The goblins are terrified of it. [creepy laugh] Good. Something should keep them honest.": "room_spider_lair_3c8896a655.mp3"
+  },
+  "room.ogre_lair": {
+    "[clears throat] An ogre lair. [pause] Bones on the floor, a fire in the corner. [creepy laugh] Very tasteful, for an ogre.": "room_ogre_lair_00a89c0735.mp3",
+    "[delighted] An ogre! Enormous, foul-tempered and thick as a castle wall. [pause] Exactly what this dungeon needed.": "room_ogre_lair_00945aed49.mp3",
+    "[sighs] Ogres. Dreadful table manners. [chuckles darkly] Mostly because the table is somebody.": "room_ogre_lair_9992b2eb00.mp3",
+    "[creepy whispering] Feel the floor shake? [normal] That's an ogre settling in. [pause] Heroes, do mind your heads. While you have them.": "room_ogre_lair_56181d5e78.mp3",
+    "[clears throat] An ogre. Not clever. Not pretty. [creepy laugh] But wonderfully, wonderfully heavy.": "room_ogre_lair_2c2f9101c2.mp3",
+    "A lair for the ogre. [pause] Leave it a few bones to chew. [chuckles darkly] It'll find more.": "room_ogre_lair_d74be7e6ec.mp3",
+    "[creepy whispering] Shh... don't wake the ogre. [normal] Actually, do. Then point it at the knights.": "room_ogre_lair_34e0ddd56a.mp3",
+    "[clears throat] Four tiles of pure brutality. [pause] I've seen cathedrals with less conviction.": "room_ogre_lair_cc7ec701fd.mp3"
+  },
+  "room.cemetery": {
+    "[inhales deeply] A cemetery. [sighs contentedly] Ah, the smell of turned earth. It smells like... potential.": "room_cemetery_e1aa94f0b6.mp3",
+    "[creepy whispering] Rest in peace... [creepy laugh] for now.": "room_cemetery_155d97c942.mp3",
+    "[clears throat] Gravestones, crosses, a little gargoyle. [pause] Every dungeon needs a place where the dead can get back to work.": "room_cemetery_808e32774c.mp3",
+    "A cemetery, keeper. [chuckles darkly] The heroes will be buried here. [pause] It's the getting up again they won't enjoy.": "room_cemetery_8f5f0fbbdb.mp3",
+    "[delighted] Graves! [pause] What is a grave, really, but a waiting room?": "room_cemetery_3b95fa1cfe.mp3",
+    "[creepy whispering] The dead don't sleep down here. [normal] They merely... wait to be asked.": "room_cemetery_7e2229f449.mp3",
+    "[clears throat] A garden of bones. [pause] Water it with heroes and watch it grow.": "room_cemetery_fcbb52e5aa.mp3",
+    "[sighs] Here lies a hero. And here. And here. [creepy laugh] And soon, over there.": "room_cemetery_438038364e.mp3"
+  },
+  "room.prison": {
+    "[clears throat] A prison. [pause] Chains on the walls, damp on the floor. [creepy laugh] Home, sweet home.": "room_prison_dc9b8cd8b7.mp3",
+    "[creepy whispering] Not everyone has to die straight away, keeper. [normal] Some can stay a while.": "room_prison_bd3d60011d.mp3",
+    "[delighted] A prison! [pause] Heroes make such excellent guests once they've stopped struggling.": "room_prison_29048aa67a.mp3",
+    "[chuckles darkly] Chains. The perfect accessory for the hero who has everything. [pause] Except freedom.": "room_prison_a7ffaad8ce.mp3",
+    "[clears throat] Lock them up. Let them think about their choices. [pause] Then help them make some new ones.": "room_prison_2785b91e5b.mp3",
+    "[creepy whispering] Hear the chains rattle? [normal] That's the sound of someone changing his mind.": "room_prison_a764c81f77.mp3",
+    "A prison. [sighs contentedly] There's something so honest about a cell. Four walls, one door, no illusions.": "room_prison_f0411c3d3b.mp3",
+    "[clears throat] A little patience, a little pain... [creepy laugh] and even a paladin can learn to love the dark.": "room_prison_c0704fa974.mp3"
+  },
+  "room.training_room": {
+    "[clears throat] A training room. [pause] Teach the goblins which end of the sword to hold. [sighs] Please.": "room_training_room_4ea563dad0.mp3",
+    "[creepy laugh] Practise, my pets. Every dummy you split today is a hero you split tomorrow.": "room_training_room_fcfee2946d.mp3",
+    "A training room. [chuckles darkly] Straw dummies, stuffed with nothing. [pause] Rather like the heroes' heads.": "room_training_room_037515cb1e.mp3",
+    "[clears throat] Discipline. Drills. Sweat. [pause] [disgusted] Well. Mostly sweat.": "room_training_room_bfa9b1c288.mp3",
+    "[creepy whispering] Train them hard, keeper. [normal] A sharper blade makes a quieter hero.": "room_training_room_522c8a3341.mp3",
+    "[sighs] Watching goblins train is like watching rain try to learn sculpture. [creepy laugh] Still, it gets there.": "room_training_room_69d2afeca8.mp3",
+    "[delighted] A training room! [pause] Nothing improves a creature like hitting something that can't hit back. [chuckles darkly] Just like the real thing.": "room_training_room_44b6a5ab1c.mp3",
+    "[clears throat] Practice makes perfect. [pause] Perfect makes corpses.": "room_training_room_156024ce8d.mp3"
+  },
+  "room.treasure_room": {
+    "[inhales deeply] A treasure room. [sighs contentedly] Gold, gleaming in the torchlight. [creepy whispering] Bait.": "room_treasure_room_94216792de.mp3",
+    "[clears throat] Marble floors, polished walls, a chest of gold. [pause] Every hero for miles will smell it. [creepy laugh] Let them come.": "room_treasure_room_701b92f58c.mp3",
+    "[delighted] Treasure! [pause] Isn't it beautiful? Every coin a hero paid for. With himself.": "room_treasure_room_9e8abf4cdc.mp3",
+    "[creepy whispering] Gold... [normal] the only thing more dependable than greed is the grave that follows it.": "room_treasure_room_b74247c67e.mp3",
+    "[clears throat] A room full of riches. [chuckles darkly] Heroes come for the gold. They stay for the funeral.": "room_treasure_room_70a197becc.mp3",
+    "[sighs] I don't care for gold myself. [pause] [creepy laugh] I care for what people do to get it.": "room_treasure_room_b57b1cf03e.mp3",
+    "[clears throat] Guard it well, keeper. [pause] Lose the gold, and the heroes win. [creepy whispering] And I do so hate a happy ending.": "room_treasure_room_990e66bc72.mp3",
+    "A treasure room. [pause] Glittering, inviting and very, very far from the exit.": "room_treasure_room_e75f2a1be1.mp3"
+  },
+  "room.infirmary": {
+    "[clears throat] An infirmary. [pause] For the converted, poor dears. [creepy laugh] Patch them up. We'll need them broken again soon.": "room_infirmary_867068b73d.mp3",
+    "[sighs] Stools, bandages and a smell of vinegar. [pause] How terribly civilised.": "room_infirmary_cb6da54fa0.mp3",
+    "[creepy whispering] Heal, my new friends... [normal] heal, and remember who it was that hurt you. [chuckles darkly] It was me.": "room_infirmary_7d1477c3f8.mp3",
+    "An infirmary. [pause] Mercy, of a sort. [creepy laugh] The sort with conditions.": "room_infirmary_d60ee094f4.mp3",
+    "[clears throat] Those who once fought us now sit here and mend. [pause] Turncoats always look so grateful.": "room_infirmary_1470815748.mp3",
+    "[delighted] A place to recover! [pause] Nothing makes a servant loyal like a second chance and a sharp reminder.": "room_infirmary_e3de05456e.mp3",
+    "[clears throat] Sit, rest, heal. [creepy whispering] And never, ever think of leaving.": "room_infirmary_77f9ebea75.mp3",
+    "An infirmary. [sighs] Kindness, in a dungeon. [pause] Don't let it spread.": "room_infirmary_a9ea044267.mp3"
+  },
+  "room.bonfire": {
+    "[inhales deeply] A bonfire. [sighs contentedly] Nothing warms the heart like a hero in the flames.": "room_bonfire_425ac8e861.mp3",
+    "[delighted] A fire! [pause] Throw them in, my pets. [creepy laugh] Both arms, both legs, all at once.": "room_bonfire_4ce6a3e72a.mp3",
+    "[clears throat] A bonfire for the bodies. [pause] Tidy, hygienic... [creepy whispering] and it smells divine.": "room_bonfire_d39964f661.mp3",
+    "[creepy whispering] Watch them burn... [normal] the flesh blackens, the ashes rise. [creepy laugh] Poetry.": "room_bonfire_7fa59d3cd3.mp3",
+    "A bonfire. [chuckles darkly] The goblins swing the corpses in. [pause] It's the only thing they do with any grace.": "room_bonfire_682133cb6f.mp3",
+    "[clears throat] Every dungeon needs a hearth. [pause] Ours burns heroes. [creepy laugh] Much cosier.": "room_bonfire_2d5b3e46fc.mp3",
+    "[sighs contentedly] The crackle of flame, the pop of a boot buckle... [creepy whispering] heaven.": "room_bonfire_8aa4469469.mp3",
+    "[clears throat] A fire, keeper. [pause] For the dead who aren't worth raising.": "room_bonfire_6316d5b626.mp3"
+  },
+  "hero_death": {
+    "[creepy laugh] One down.": "hero_death_eb830db762.mp3",
+    "[clears throat] Another hero. [pause] Fallen. [creepy whispering] Do they ever tire of that?": "hero_death_70278bd0b9.mp3",
+    "[sighs contentedly] Ahh. Listen to that silence where a hero used to be.": "hero_death_f622666940.mp3",
+    "[delighted] Oh, well done. [pause] Messy, but well done.": "hero_death_98664f4e3c.mp3",
+    "[chuckles darkly] He came for glory. [pause] Glory is overrated.": "hero_death_bf687e7e53.mp3",
+    "[creepy whispering] Shh... [normal] he's resting now. [creepy laugh] Forever.": "hero_death_204348cc30.mp3",
+    "[clears throat] And so ends a promising career. [pause] Well. A career.": "hero_death_7f1b08fc27.mp3",
+    "[creepy laugh] Somebody check his pockets. [pause] And his teeth. Gold fillings, you never know.": "hero_death_44ae1ed32f.mp3"
+  },
+  "skeleton_raised": {
+    "[creepy whispering] Rise... [creepy laugh] rise and serve.": "skeleton_raised_00c8afc35b.mp3",
+    "[clears throat] The dead walk again. [pause] And they walk for me.": "skeleton_raised_32ab9a5cec.mp3",
+    "[delighted] A skeleton! [pause] No flesh, no fear, no complaints. The perfect employee.": "skeleton_raised_2ccfe9f49d.mp3",
+    "[creepy laugh] Back from the grave, and not a moment too soon. There's digging to be done.": "skeleton_raised_bab9c2cc98.mp3",
+    "[chuckles darkly] He was a hero once. [pause] Now he's useful.": "skeleton_raised_1cab119d9d.mp3",
+    "[creepy whispering] Bones rattle, the earth gives way... [normal] welcome back, old friend. Do try to keep your head this time.": "skeleton_raised_d5096b6536.mp3",
+    "[clears throat] Death is not the end, down here. [pause] It's the probation period.": "skeleton_raised_b7904e1762.mp3",
+    "[sighs contentedly] I do love a resurrection. [pause] It's so much tidier than the alternative.": "skeleton_raised_045f8e75b1.mp3"
+  },
+  "hero_converted": {
+    "[creepy laugh] Converted. [pause] It's amazing what a little time in chains does for one's principles.": "hero_converted_032fd6781d.mp3",
+    "[clears throat] Another soul sees the light. [pause] Or rather, the lack of it.": "hero_converted_c6117aa49f.mp3",
+    "[delighted] Welcome to the family! [creepy whispering] The family does not let go.": "hero_converted_82a4fa2fa4.mp3",
+    "[chuckles darkly] He fought us bravely. [pause] Now he fights for us. Bravery is so wonderfully portable.": "hero_converted_1c69741cf2.mp3",
+    "[clears throat] A hero, turned. [pause] His friends will be so surprised. [creepy laugh] Briefly.": "hero_converted_bc8660dcd4.mp3",
+    "[creepy whispering] Kneel... [normal] there. Doesn't that feel better?": "hero_converted_7a43b3dd15.mp3",
+    "[sighs contentedly] There's no convert like a broken hero. [pause] So eager. So very grateful.": "hero_converted_124b92c422.mp3",
+    "[clears throat] From champion to servant in a single afternoon. [creepy laugh] I should write a pamphlet.": "hero_converted_2575880cb3.mp3"
+  }
+}

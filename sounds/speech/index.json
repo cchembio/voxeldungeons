@@ -1,0 +1,466 @@
+{
+  "knight": {
+    "starter": {
+      "[inhales deeply] Smell that? Damp stone and fear. [laughs heartily] I love it!": "knight_starter_ba72f1bc4c.mp3",
+      "[booming] Right! [eager] Which way to the biggest thing down here?": "knight_starter_0c3aaf8051.mp3",
+      "[curious] Did you hear that? [grins] Sounded like something small and stupid.": "knight_starter_de4a947eaa.mp3",
+      "[cheerfully] Lovely day for a dungeon run, eh?": "knight_starter_c197295d58.mp3",
+      "[proudly] When this is over, they'll sing songs about me. [chuckles] They might even mention you!": "knight_starter_883feec613.mp3",
+      "[confident] Stay behind me. [smug] Well behind me.": "knight_starter_c0e055134e.mp3",
+      "[sniffs] Goblins. I can smell them. [disgusted] Filthy little things.": "knight_starter_3e7b12573e.mp3",
+      "[delighted] Spam! Spam! Spam! Spam!": "knight_starter_835f57c76b.mp3"
+    },
+    "answer": {
+      "[laughs] Leave that to me.": "knight_answer_95d27a1b94.mp3",
+      "[booming] Nonsense! [excited] Onwards!": "knight_answer_6b1c4950a6.mp3",
+      "[dismissive] Whatever it is, I'll hit it.": "knight_answer_2c1fb3256f.mp3",
+      "[impatient] Less talking, more glory.": "knight_answer_01eb891d2f.mp3",
+      "[arrogant] Fear is for the weak.": "knight_answer_bb906e27be.mp3",
+      "[scoffs] Bah! I've seen worse.": "knight_answer_767b4e1a98.mp3",
+      "[impatient] Keep up, then!": "knight_answer_6073262698.mp3",
+      "[delighted] Splendid! Absolutely splendid.": "knight_answer_177684d42a.mp3"
+    },
+    "spot": {
+      "[laughs] There you are, you little vermin!": "knight_spot_6a65dd7d44.mp3",
+      "[shouting][excited] Minions! At last, something to hit!": "knight_spot_7d7368fcf6.mp3"
+    },
+    "ally_down": {
+      "[shocked] Nooooo! [angry] Right. Now I'm angry.": "knight_ally_down_400132f55c.mp3",
+      "[shouting][furious] You'll pay for that, you wretches!": "knight_ally_down_b3e8f1d6c8.mp3"
+    },
+    "flee": {
+      "[panicked] This is a tactical retreat! [defensive] Tactical!": "knight_flee_3f9b9ceb96.mp3",
+      "[shouting] Fall back! [flustered] I mean... I'll be back!": "knight_flee_59956b51d3.mp3"
+    },
+    "gold": {
+      "[laughs] Spoils for the victor!": "knight_gold_7becc34f37.mp3",
+      "[smug] Gold! As it should be.": "knight_gold_37c25b7972.mp3"
+    },
+    "trap": {
+      "[disgusted] A trap? How cowardly.": "knight_trap_c97ceb4dfa.mp3",
+      "[commanding] Hold! [wary] Something nasty in the floor there.": "knight_trap_ff096ffe61.mp3"
+    },
+    "death": {
+      "[agonized scream] Aaargh! [gasping] Not... like... this...": "knight_death_bf7183badd.mp3",
+      "[choking] Ugh... [weakly] the songs... [last breath]": "knight_death_4605270874.mp3"
+    },
+    "hurt": {
+      "[grunts in pain] Hngh! [angry] Is that all?": "knight_hurt_df719d9cc4.mp3",
+      "[pained shout] Argh!": "knight_hurt_08bd7d8ebc.mp3"
+    },
+    "ko": {
+      "[dazed groan] Ooohh...": "knight_ko_7bc9e1692d.mp3",
+      "[stunned] Wha-? [groans]": "knight_ko_87753fab94.mp3"
+    },
+    "battle": {
+      "[battle cry][shouting] For glory!": "knight_battle_8c23ba9272.mp3",
+      "[roaring] Have at you, vermin!": "knight_battle_5c6718833d.mp3"
+    }
+  },
+  "paladin": {
+    "starter": {
+      "[warmly] Everyone all right back there?": "paladin_starter_06ef1517a2.mp3",
+      "[reassuring] Stay close. We go in together and we come out together.": "paladin_starter_b2d4688a49.mp3",
+      "[alert] Did you hear that? [protective] Stay behind me.": "paladin_starter_1f4e5882ee.mp3",
+      "[encouraging] Spirits up, friends. We've faced worse than this.": "paladin_starter_407686ffe2.mp3",
+      "[thoughtful] Which way do you reckon?": "paladin_starter_dda22212ff.mp3",
+      "[caring] Mind your footing. These stones are slick.": "paladin_starter_47cf25e64e.mp3",
+      "[concerned] Anyone hurt? Say so if you are.": "paladin_starter_24c393c751.mp3",
+      "[uneasy] Strange. It's awfully quiet down here.": "paladin_starter_54e99e965f.mp3"
+    },
+    "answer": {
+      "[calm] Steady now. I've got you.": "paladin_answer_7168d21f89.mp3",
+      "[resolute] Whatever comes, we face it together.": "paladin_answer_c7c412f30f.mp3",
+      "[friendly] Fair enough. Let's keep moving.": "paladin_answer_d1108bde39.mp3",
+      "[reassuring] Don't worry. I'm right here.": "paladin_answer_a458ddf696.mp3",
+      "[approving] Good thinking. Stay sharp.": "paladin_answer_74c0f19fe0.mp3",
+      "[warmly] Courage, friend.": "paladin_answer_3c3e51e1f1.mp3",
+      "[chuckles] We'll be all right.": "paladin_answer_3848657728.mp3",
+      "[thoughtful] Hm. [serious] Keep your eyes open.": "paladin_answer_098d111f39.mp3"
+    },
+    "spot": {
+      "[shouting] Here they come! [commanding] Get behind me!": "paladin_spot_f8d5a1382e.mp3",
+      "[shouting][resolute] Shields up, friends! Enemies ahead!": "paladin_spot_b95227b713.mp3"
+    },
+    "ally_down": {
+      "[pleading] Stay with me!": "paladin_ally_down_2c62ea2b40.mp3",
+      "[grieving] We've lost one. [shouting][resolute] Hold together, all of you!": "paladin_ally_down_1c4338bbbd.mp3"
+    },
+    "flee": {
+      "[shouting][urgent] Go! Go! I'll cover you!": "paladin_flee_d540f72317.mp3",
+      "[shouting][commanding] Pull back, everyone! Now!": "paladin_flee_7b8992c146.mp3"
+    },
+    "gold": {
+      "[pleased] Well, that'll help the village.": "paladin_gold_937c7465d7.mp3",
+      "[gently] A fair reward. Let's not be greedy.": "paladin_gold_954a7aa740.mp3"
+    },
+    "trap": {
+      "[alarmed] Careful! There's a trap here.": "paladin_trap_7a9d398fd5.mp3",
+      "[firm] Everyone stop. [cautious] Watch the floor.": "paladin_trap_2ad4cb628a.mp3"
+    },
+    "death": {
+      "[pained gasp] Ah! [weakly] Keep... them... safe...": "paladin_death_eea103c55e.mp3",
+      "[agonized groan] Ungh... [last breath] forgive me...": "paladin_death_2163307c46.mp3"
+    },
+    "hurt": {
+      "[grunts in pain] Ugh! [resolute] I'm fine!": "paladin_hurt_7aede313f4.mp3",
+      "[pained shout] Agh!": "paladin_hurt_7384aaa173.mp3"
+    },
+    "ko": {
+      "[dazed groan] Mmmh...": "paladin_ko_ebfbfef1bb.mp3",
+      "[stunned][weakly] Hold... the line...": "paladin_ko_295458e04c.mp3"
+    },
+    "battle": {
+      "[battle cry][shouting] Stand with me!": "paladin_battle_fe7d0018a4.mp3",
+      "[shouting][resolute] For the light!": "paladin_battle_1cc742b3ef.mp3"
+    }
+  },
+  "ranger": {
+    "starter": {
+      "[sighs] No sky, no wind, no birdsong. [bitter] I hate it down here.": "ranger_starter_a62042a5b0.mp3",
+      "[quietly][focused] Tracks. Small ones. [intrigued] Fresh, too.": "ranger_starter_ff5fd41d3a.mp3",
+      "[whispers] Did you hear that? Something scraped, up ahead.": "ranger_starter_ea6a87eb6f.mp3",
+      "[wistful] I'd very much prefer a walk in the woods.": "ranger_starter_90d393efe0.mp3",
+      "[uneasy] The air's wrong. Too still.": "ranger_starter_4cb4a3b77e.mp3",
+      "[frustrated] Which way? I can't read the stars down here.": "ranger_starter_714763c4e6.mp3",
+      "[wary] Something's been eating here. [quietly] Recently.": "ranger_starter_985054f92f.mp3",
+      "[sarcastic] Lovely day for it, I'm sure. [sighs] Shame we can't see it.": "ranger_starter_39ef8dac63.mp3"
+    },
+    "answer": {
+      "[skeptical] Hm. I'd trust my nose before that.": "ranger_answer_391e61dfc9.mp3",
+      "[whispers] Quiet a moment. Listen.": "ranger_answer_491469463a.mp3",
+      "[wistful] I just want to see the sky again.": "ranger_answer_d8934526f0.mp3",
+      "[calm][quietly] Easy. Don't spook anything.": "ranger_answer_27a0604d84.mp3",
+      "[excited] Look, over here!": "ranger_answer_f177dde090.mp3",
+      "[thoughtful] Fair. [cautious] But watch the shadows.": "ranger_answer_d546339806.mp3",
+      "[melancholy] The woods were never this unkind.": "ranger_answer_79c8597f96.mp3",
+      "[whispers] Stay low and stay quiet.": "ranger_answer_7e3f9f2117.mp3"
+    },
+    "spot": {
+      "[alert][urgent] There! Movement ahead!": "ranger_spot_d354aabf47.mp3",
+      "[focused] I see them. [firm] Ready yourselves.": "ranger_spot_571fdc290e.mp3"
+    },
+    "ally_down": {
+      "[sad][quietly] No... we've lost one.": "ranger_ally_down_9ca558f51a.mp3",
+      "[softly] Rest now, friend. [determined] I'll get the rest of us out.": "ranger_ally_down_69e6398a19.mp3"
+    },
+    "flee": {
+      "[shouting][urgent] Back! Back the way we came!": "ranger_flee_21e44788f1.mp3",
+      "[urgent] This is no place to die. [shouting] Run!": "ranger_flee_3e221cf7c1.mp3"
+    },
+    "gold": {
+      "[amused] Huh. Shiny. [wistful] Might buy me a cabin in the woods.": "ranger_gold_8c8447dc1c.mp3",
+      "[content] I'll take it. For the long road home.": "ranger_gold_c76bbad737.mp3"
+    },
+    "trap": {
+      "[sharply] Wait. [focused] The dust is disturbed here. A trap.": "ranger_trap_0c9e8d9657.mp3",
+      "[cautious] Hold up. I don't like the look of this.": "ranger_trap_a1959c1738.mp3"
+    },
+    "death": {
+      "[pained gasp] Ah! [whispering] The trees... [last breath]": "ranger_death_bfdc7d2201.mp3",
+      "[agonized groan] Nngh... [weakly] so far from home...": "ranger_death_d3c49b01c9.mp3"
+    },
+    "hurt": {
+      "[sharp gasp of pain] Hah!": "ranger_hurt_17ae043881.mp3",
+      "[grunts in pain] Ngh!": "ranger_hurt_40b58393e1.mp3"
+    },
+    "ko": {
+      "[dazed groan] Ohhh...": "ranger_ko_4d5c93a62c.mp3",
+      "[stunned][weakly] Where... am I...": "ranger_ko_a1d9a796a0.mp3"
+    },
+    "battle": {
+      "[shouting][fierce] Now!": "ranger_battle_dc14dd0a4a.mp3",
+      "[battle cry] For the wilds!": "ranger_battle_d5b8c7b2d6.mp3"
+    }
+  },
+  "rogue": {
+    "starter": {
+      "[annoyed][quietly] Why is everyone walking so loud?": "rogue_starter_16a2363b6f.mp3",
+      "[flatly] I'm only here for my share. Let's be clear on that.": "rogue_starter_aab9bdc8c0.mp3",
+      "[sarcastic] Did you hear that, or am I the only one paying attention?": "rogue_starter_c0a1db1ca5.mp3",
+      "[irritated] Who picked this route? [sighs] Right. Never again.": "rogue_starter_2c2a073b05.mp3",
+      "[cold] If this goes wrong, I'm not waiting for anyone.": "rogue_starter_c1f19760fb.mp3",
+      "[suspicious] Something about this place stinks. [dryly] Besides you lot.": "rogue_starter_bfe9250c72.mp3",
+      "[suspicious][quietly] Anyone else feel watched?": "rogue_starter_a8cb169029.mp3",
+      "[sarcastic] So who's actually in charge here? Nobody? [dryly] Great.": "rogue_starter_30d9d71eb3.mp3"
+    },
+    "answer": {
+      "[bored] Yeah, sure.": "rogue_answer_deb3fe9e16.mp3",
+      "[dismissive] Not my problem.": "rogue_answer_9657cad943.mp3",
+      "[sarcastic] Whatever you say.": "rogue_answer_929748b360.mp3",
+      "[dryly] Funny. [suspicious] I don't trust it either.": "rogue_answer_9ac7718e1c.mp3",
+      "[annoyed][whispers] Keep it down, will you?": "rogue_answer_5629ab8e29.mp3",
+      "[flatly] I work better alone, just so you know.": "rogue_answer_bcf882b131.mp3",
+      "[suspicious] Mm. Don't touch anything.": "rogue_answer_f1b6b5a95d.mp3",
+      "[irritated] One second! Can you keep it quiet for one second?!": "rogue_answer_7eb1392667.mp3"
+    },
+    "spot": {
+      "[dryly] Company. [sighs] Great.": "rogue_spot_209ea86a38.mp3",
+      "[annoyed] Here they come. Try not to get in my way.": "rogue_spot_99981d4b32.mp3"
+    },
+    "ally_down": {
+      "[coldly] Told you. Should've stayed behind me.": "rogue_ally_down_f59bb68ca7.mp3",
+      "[flatly] One less to share with. [dryly] Not that I'm counting.": "rogue_ally_down_60b60f23a4.mp3"
+    },
+    "flee": {
+      "[casually] I'm out. [sarcastic] Good luck.": "rogue_flee_6a7a79619d.mp3",
+      "[shouting] Every man for himself!": "rogue_flee_329e96ec33.mp3"
+    },
+    "gold": {
+      "[possessive][threatening] That's mine. Don't even look at it.": "rogue_gold_a7d13ca22a.mp3",
+      "[pleased] Now we're talking.": "rogue_gold_b775a6e8f3.mp3"
+    },
+    "trap": {
+      "[smug] Trap. Thought so.": "rogue_trap_49348c04f8.mp3",
+      "[dryly] Don't step there. [indifferent] Or do, I'm not your mum.": "rogue_trap_9cef905362.mp3"
+    },
+    "death": {
+      "[pained gasp] Hah! [bitter] Should've... gone alone...": "rogue_death_e41b8d7f5f.mp3",
+      "[agonized groan] Ugh... [last breath]": "rogue_death_232b9f9867.mp3"
+    },
+    "hurt": {
+      "[hisses in pain] Tsss! [annoyed] Damn it!": "rogue_hurt_eea98fcd49.mp3",
+      "[grunts in pain] Ngh!": "rogue_hurt_b1d54d78be.mp3"
+    },
+    "ko": {
+      "[dazed groan] Ugh...": "rogue_ko_2c7cf3f4e6.mp3",
+      "[stunned][mumbling] Not... again...": "rogue_ko_367ac3fd41.mp3"
+    },
+    "battle": {
+      "[snarling] Come on, then!": "rogue_battle_8eb2854ebe.mp3",
+      "[shouting][fierce] Out of my way!": "rogue_battle_39c93928f9.mp3"
+    }
+  },
+  "sorcerer": {
+    "starter": {
+      "[disdainful] Must we crawl through every damp hole in this kingdom?": "sorcerer_starter_b88df903f6.mp3",
+      "[menacing] Someone will pay for this.": "sorcerer_starter_6488acf307.mp3",
+      "[bored] This really is below me...": "sorcerer_starter_a86a32ef9d.mp3",
+      "[haughty] Whoever built this place had no taste whatsoever.": "sorcerer_starter_528906baa0.mp3",
+      "[condescending] Do try to keep up. [cold] I won't wait.": "sorcerer_starter_93cabfea56.mp3",
+      "[darkly] I can feel it. [vengeful] Something down here.": "sorcerer_starter_3e57cfe861.mp3",
+      "[sarcastic] Lovely. More darkness. How original.": "sorcerer_starter_f5b8fc64a5.mp3",
+      "[icy] Which of you suggested coming here, exactly?": "sorcerer_starter_7e0333d89c.mp3"
+    },
+    "answer": {
+      "[bored] How very dull.": "sorcerer_answer_cd8880b734.mp3",
+      "[sighs] Spare me.": "sorcerer_answer_014fe80b87.mp3",
+      "[menacing] I'll burn it, whatever it is.": "sorcerer_answer_3e51bccf2a.mp3",
+      "[dismissive] I have no time for this.": "sorcerer_answer_a6b788c40c.mp3",
+      "[sarcastic] Fascinating. Truly. [scoffs]": "sorcerer_answer_5043b43a61.mp3",
+      "[condescending] Obviously.": "sorcerer_answer_e98b328c0e.mp3",
+      "[menacing] Let them come. [vengeful] I remember every face.": "sorcerer_answer_ff6da2704f.mp3",
+      "[arrogant] Leave the thinking to me.": "sorcerer_answer_534a8916ee.mp3"
+    },
+    "spot": {
+      "[laughs] Oh, look. [mischievously] Kindling.": "sorcerer_spot_0ff2bfee9c.mp3",
+      "[menacing][sweetly] Come closer little things. I insist.": "sorcerer_spot_8ded13a3fb.mp3"
+    },
+    "ally_down": {
+      "[contemptuous] Fool. [sighs] Very well, I'll avenge you.": "sorcerer_ally_down_8cf4c29ab6.mp3",
+      "[furious][quietly] Someone will burn for that.": "sorcerer_ally_down_e2f7bdd7dd.mp3"
+    },
+    "flee": {
+      "[seething] This isn't over. [vengeful] I never forget.": "sorcerer_flee_0c910475ca.mp3",
+      "[angry] I'll be back, [menacing] and I'll bring fire.": "sorcerer_flee_d1f110ff55.mp3"
+    },
+    "gold": {
+      "[haughty] Mine. Obviously.": "sorcerer_gold_979f2b5500.mp3",
+      "[satisfied] At last, something of interest.": "sorcerer_gold_7c6f41fcc9.mp3"
+    },
+    "trap": {
+      "[scoffs] A trap. How crude.": "sorcerer_trap_92fce10e55.mp3",
+      "[sharply] Stop. [condescending] There's something clumsy hidden there.": "sorcerer_trap_842b109914.mp3"
+    },
+    "death": {
+      "[agonized scream] Aaah! [seething][weakly] You... will... burn...": "sorcerer_death_d8dc462cee.mp3",
+      "[choking] Impossible... [last breath]": "sorcerer_death_79970e34f9.mp3"
+    },
+    "hurt": {
+      "[pained hiss] Agh! [furious] How dare you!": "sorcerer_hurt_8d09dd38b4.mp3",
+      "[sharp cry of pain] Ah!": "sorcerer_hurt_4fa59955de.mp3"
+    },
+    "ko": {
+      "[dazed groan] Mmmh...": "sorcerer_ko_7aaa2c309a.mp3",
+      "[stunned][weakly] Insolent... wretch...": "sorcerer_ko_a5cbb5ae13.mp3"
+    },
+    "battle": {
+      "[menacing laugh] Burn!": "sorcerer_battle_489925da78.mp3",
+      "[shouting][commanding] Kneel before me!": "sorcerer_battle_355a624e97.mp3"
+    }
+  },
+  "thief": {
+    "starter": {
+      "[whispers][calm] Softly now. Every footstep is an invitation.": "thief_starter_1295bbbb18.mp3",
+      "[whispers][amused] Somewhere down here, someone is sitting on a fortune. How rude of them.": "thief_starter_fb66a7aaac.mp3",
+      "[whispers] Did you hear that? No? [pleased] Good. Neither did they.": "thief_starter_f64354a607.mp3",
+      "[whispers][dreamy] Gold, gems, a chest or two. I can almost smell it.": "thief_starter_34c6831d7e.mp3",
+      "[whispers][curious] Which way, do you suppose, to the money?": "thief_starter_dbbc72c5ef.mp3",
+      "[whispers][charming] A word of advice: whatever glitters, let me reach it first.": "thief_starter_dfc3482443.mp3",
+      "[whispers][cautious] Mind the floor. Clever dungeons bite.": "thief_starter_bc9c0ba15b.mp3",
+      "[whispers][mischievously] Lovely evening for a little burglary.": "thief_starter_587c26d11f.mp3"
+    },
+    "answer": {
+      "[whispers][pained] Lower your voice, I beg you.": "thief_answer_898a1e2299.mp3",
+      "[whispers][dryly] Fascinating. Now hush.": "thief_answer_bb8c0dd4a0.mp3",
+      "[whispers][casual] As long as there's gold at the end of it.": "thief_answer_3900f9e1a6.mp3",
+      "[whispers][soothing] Patience. The best things are found quietly.": "thief_answer_3242b27e12.mp3",
+      "[whispers][amused] Mm. I'll keep that in mind. Briefly.": "thief_answer_25ff136572.mp3",
+      "[whispers][tense] Hush. Something's listening.": "thief_answer_42d9c455fa.mp3",
+      "[whispers][smooth] Profit first, conversation later.": "thief_answer_dc3cb7a7ef.mp3",
+      "[whispers][sarcastic] Charming. Truly.": "thief_answer_31227bee89.mp3"
+    },
+    "spot": {
+      "[whispers][tense] Company. Do let's not make a scene.": "thief_spot_ab2f85ed4f.mp3",
+      "[whispers][disappointed] Ah. We've been noticed. Pity.": "thief_spot_675bdb3971.mp3"
+    },
+    "ally_down": {
+      "[whispers][wry] A pity. Their share, at least, survives them.": "thief_ally_down_4cb7aeb8af.mp3",
+      "[whispers][somber] Gone. Quietly, I hope.": "thief_ally_down_9aa1258a47.mp3"
+    },
+    "flee": {
+      "[whispers][urgent] Time to make an exit, I think.": "thief_flee_4cc5f66aff.mp3",
+      "[whispers][smooth] Discretion, my friends, is the better part of profit.": "thief_flee_fa89701d92.mp3"
+    },
+    "gold": {
+      "[whispers][delighted] Oh, hello, beautiful.": "thief_gold_b6ddb68d33.mp3",
+      "[whispers][satisfied] Now that is what I came for.": "thief_gold_999fda4a7c.mp3"
+    },
+    "trap": {
+      "[whispers][firm] Stop. Nobody move. [focused] Let me see to this.": "thief_trap_70f1c70761.mp3",
+      "[whispers][amused] A pressure plate. [scoffs] Amateurs.": "thief_trap_bda848a405.mp3"
+    },
+    "death": {
+      "[pained gasp] Ah... [whispers][wry] What a waste...": "thief_death_f6d80f48a3.mp3",
+      "[choking][whispers] My... gold... [last breath]": "thief_death_e49514b2b8.mp3"
+    },
+    "hurt": {
+      "[sharp intake of breath] Hss!": "thief_hurt_0b42ed06d5.mp3",
+      "[whispers][pained] Ow. Rude.": "thief_hurt_f097aab614.mp3"
+    },
+    "ko": {
+      "[dazed groan] Mmm...": "thief_ko_2d0f837d20.mp3",
+      "[stunned][whispers] Oh... bother...": "thief_ko_9d3f48d370.mp3"
+    },
+    "battle": {
+      "[whispers][fierce] Quickly now.": "thief_battle_f7e33ff5db.mp3",
+      "[hissing] Strike first.": "thief_battle_9d5eb22952.mp3"
+    }
+  },
+  "villager1": {
+    "starter": {
+      "[nervous] Are we even supposed to be down here?": "villager1_starter_acca8e6dd5.mp3",
+      "[startled] What was that? [scared] Did you hear that?": "villager1_starter_1ef399aa46.mp3",
+      "[confused] Which way's out again? I've gone all turned around.": "villager1_starter_5fcbcc4246.mp3",
+      "[impressed] Ooh, look at that wall. Proper fancy, that.": "villager1_starter_5c9855ae77.mp3",
+      "[nervous laugh] Me mam said I'd come to no good. [confused] She never said a dungeon, mind.": "villager1_starter_a6f635a170.mp3",
+      "[whining] Is it much further? Me feet are killing us.": "villager1_starter_fe18de945b.mp3",
+      "[nervous][curious] Are there goblins down here? Like, real ones?": "villager1_starter_d39c8a8100.mp3",
+      "[impressed] Torches on the walls. Posh, this place.": "villager1_starter_64f4da5527.mp3"
+    },
+    "answer": {
+      "[whimpering] I just want to go home...": "villager1_answer_a2874a1df6.mp3",
+      "[nervous] Eeh, I don't like this one bit.": "villager1_answer_51ebdd65e2.mp3",
+      "[confused] Oh aye? If you say so.": "villager1_answer_b8f103ef29.mp3",
+      "[panicked] Was that an orc? That was an orc, wasn't it?": "villager1_answer_1ddc91c752.mp3",
+      "[pleading] Can we go back now?": "villager1_answer_75f335bb82.mp3",
+      "[awed] Wow...": "villager1_answer_3231697240.mp3",
+      "[scared] Don't leave us behind, eh?": "villager1_answer_5bc569cb6a.mp3",
+      "[defensive] I'm not scared. [shivering] I'm just... cold.": "villager1_answer_00c7d5f376.mp3"
+    },
+    "spot": {
+      "[screaming] Monsters! Real monsters!": "villager1_spot_fea1385387.mp3",
+      "[panicked] Oh no, oh no, oh no!": "villager1_spot_f31c0c9e84.mp3"
+    },
+    "ally_down": {
+      "[horrified] They're dead! They're actually dead!": "villager1_ally_down_9178517757.mp3",
+      "[crying][pleading] Get up! Please get up!": "villager1_ally_down_718e622204.mp3"
+    },
+    "flee": {
+      "[screaming] Run! Run for it!": "villager1_flee_37194ea0e4.mp3",
+      "[crying] I want me mam!": "villager1_flee_9f47cdf3a2.mp3"
+    },
+    "gold": {
+      "[excited] Gold! Real gold! [giggles] Wait till they see this at the pub!": "villager1_gold_539f920ed8.mp3",
+      "[awed] Ooh, shiny!": "villager1_gold_5d89d2401c.mp3"
+    },
+    "trap": {
+      "[confused] What's that on the floor? [nervous] Is that bad?": "villager1_trap_e4ed9df9e9.mp3",
+      "[excited] Ooh, a button! [curious] Should I press it?": "villager1_trap_f288e6e74b.mp3"
+    },
+    "death": {
+      "[screaming] Aaaah! [crying] Mam...": "villager1_death_233c6fee62.mp3",
+      "[gasping][weakly] I... I want to go home... [last breath]": "villager1_death_cd3ed6a9a1.mp3"
+    },
+    "hurt": {
+      "[yelps in pain] Ow! Ow, ow!": "villager1_hurt_5f6e9d8bc1.mp3",
+      "[crying out] Argh! That hurts!": "villager1_hurt_ff63b9dba1.mp3"
+    },
+    "ko": {
+      "[dazed groan] Ooohh...": "villager1_ko_1c4cbc02c2.mp3",
+      "[stunned][confused] Is it... Tuesday?": "villager1_ko_749f879304.mp3"
+    },
+    "battle": {
+      "[nervous][shouting] Have at you! I think!": "villager1_battle_e9124338f7.mp3",
+      "[panicked shout] Get away! Get away!": "villager1_battle_1996a7214d.mp3"
+    }
+  },
+  "villager2": {
+    "starter": {
+      "[nervous] Did I hear something? [panicked] I definitely heard something.": "villager2_starter_b4b9fb656d.mp3",
+      "[confused] Where should we go? I'm lost, I am.": "villager2_starter_d0acfb7505.mp3",
+      "[grumbling] Lovely day for a dungeon run, they said. [sarcastic] Lovely, my foot.": "villager2_starter_84c358f263.mp3",
+      "[excited] Ooh, a big door! [curious] What do you think's behind it?": "villager2_starter_f4dc471f3e.mp3",
+      "[nervous] Is that blood? [scared] Tell me that's not blood.": "villager2_starter_d8e412345e.mp3",
+      "[cheerfully] Mind you, it's warmer than the farm.": "villager2_starter_108644623b.mp3",
+      "[worried] What do goblins eat? [scared] Not people, is it?": "villager2_starter_4177ecb65b.mp3",
+      "[uncertain] Should we have brought more pitchforks?": "villager2_starter_bc06e82164.mp3"
+    },
+    "answer": {
+      "[scared] Oh, don't say that.": "villager2_answer_b79a9a863c.mp3",
+      "[sighs] I'd rather be home milking the goats.": "villager2_answer_b01e2fbffa.mp3",
+      "[impressed] Ooh, I never thought of that.": "villager2_answer_df0a42db9d.mp3",
+      "[panicked] An orc? Was that an orc?": "villager2_answer_7c9a8b779f.mp3",
+      "[nervous] Hold my hand, will you?": "villager2_answer_6f94e75313.mp3",
+      "[flustered] Right. Yes. Absolutely. [confused] What?": "villager2_answer_1ea378b273.mp3",
+      "[excited] Lush! [nervous] I mean... scary.": "villager2_answer_97ee7bd4ff.mp3",
+      "[pleading] Enough about that, please.": "villager2_answer_1a63e8b93c.mp3"
+    },
+    "spot": {
+      "[screaming] There's things! Horrible things!": "villager2_spot_cb26f4744e.mp3",
+      "[terrified] Oh, they've got teeth! Look at the teeth!": "villager2_spot_d7826725a6.mp3"
+    },
+    "ally_down": {
+      "[gasps] Oh no! [crying] Oh, that's awful!": "villager2_ally_down_e625478bcd.mp3",
+      "[crying][pleading] Wake up! Please, wake up!": "villager2_ally_down_d605334168.mp3"
+    },
+    "flee": {
+      "[panicked] I'm going home! Right now!": "villager2_flee_a6db249193.mp3",
+      "[shouting] Out! Everybody out!": "villager2_flee_68a3995e4d.mp3"
+    },
+    "gold": {
+      "[excited] Ooh, lush! We're rich!": "villager2_gold_567776b8b1.mp3",
+      "[amazed] Is it real gold? It looks real!": "villager2_gold_6dc3546c69.mp3"
+    },
+    "trap": {
+      "[nervous] What's that clicking? [scared] Is it supposed to click?": "villager2_trap_0c23f5698e.mp3",
+      "[cautious] Ooh, careful. That floor's funny.": "villager2_trap_9231714674.mp3"
+    },
+    "death": {
+      "[screaming] Aaaah! [weakly] Tell the goats...": "villager2_death_38178a8f89.mp3",
+      "[gasping][crying] Oh... oh no... [last breath]": "villager2_death_94cfda3b81.mp3"
+    },
+    "hurt": {
+      "[yelps in pain] Ow! Ow!": "villager2_hurt_e3ca472429.mp3",
+      "[crying out] Ahh! Not fair!": "villager2_hurt_355aee3559.mp3"
+    },
+    "ko": {
+      "[dazed groan] Ohhh...": "villager2_ko_4985fc8eab.mp3",
+      "[stunned][confused] Who turned the lights off?": "villager2_ko_abec2081a1.mp3"
+    },
+    "battle": {
+      "[nervous][shouting] Come on, then! Please don't!": "villager2_battle_a1d28d0d3d.mp3",
+      "[panicked shout] Pitchforks up!": "villager2_battle_7812ccddb9.mp3"
+    }
+  }
+}

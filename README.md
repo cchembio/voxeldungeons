@@ -29,7 +29,7 @@ the countdown runs out. If the HQ's goblin shaman dies, the game is lost.
 
 ---
 
-This repository only holds the built demo (published from a private development repository): version 2026-12-11, built 2026-12-11 from commit 4856690.
+This repository only holds the built demo (published from a private development repository): version v2, built 2026-12-19 from commit 84a57aa.
 
 **Licence:** all rights reserved. You may play the game for your own personal, non-commercial entertainment; copying,
 redistributing, modifying, reverse engineering or reusing any part of it (code, art, models, data) is not permitted.
