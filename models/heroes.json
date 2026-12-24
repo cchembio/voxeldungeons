@@ -1,17 +1,1 @@
-{
- "goblin": [],
- "goblin_shaman": [],
- "knight": [],
- "goblin_archer": [],
- "cave_troll": [],
- "skeleton": [],
- "ogre": [],
- "skeleton_archer": [],
- "skeleton_shaman": [],
- "ranger": [],
- "paladin": [],
- "rogue": [],
- "thief": [],
- "villager": [],
- "sorcerer": []
-}
+{"goblin":[],"goblin_shaman":[],"knight":[],"goblin_archer":[],"cave_troll":[],"skeleton":[],"ogre":[],"skeleton_archer":[],"skeleton_shaman":[],"ranger":[],"paladin":[],"rogue":[],"thief":[],"villager":[],"sorcerer":[],"wizard":[]}
