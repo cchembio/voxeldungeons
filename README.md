@@ -32,7 +32,7 @@ the dungeon heart until you build a treasure room; what thieves carry off is gon
 
 ---
 
-This repository only holds the built demo (published from a private development repository): version v4, built 2026-12-26 from commit 180c6b2.
+This repository only holds the built demo (published from a private development repository): version v5, built 2026-12-27 from commit 28399f1.
 
 **Licence:** all rights reserved. You may play the game for your own personal, non-commercial entertainment; copying,
 redistributing, modifying, reverse engineering or reusing any part of it (code, art, models, data) is not permitted.
